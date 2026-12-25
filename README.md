@@ -6,6 +6,20 @@
 </p>
 <p align="center"><sub>Apple çipli Mac, macOS 13 ve sonrası · Windows 10 ve 11 (64 bit)</sub></p>
 
+## İçeriden
+
+**Odanı kur, arkadaşların gelsin.** Bir ad yaz, **Oda Oluştur**'a bas, odan hazır. Arkadaşların kodunla katılır, masaya oturunca konuşmaya başlarsınız. Kim konuşuyorsa oda onun rengiyle aydınlanır.
+
+<img src="giris.webp" width="100%" alt="Uzayda süzülen Talker penceresine yaklaşılıyor: oda adı yazılıyor, oda kuruluyor, Görkem ve Berkin masaya geliyor.">
+
+**Odaların ve arkadaşların sol panelde.** Hangi odada kim var, kim çevrimiçi, odaya girmeden görürsün. Bir arkadaşına tıklayınca özel sohbet açılır, istersen oradan sesli de ararsın.
+
+<img src="panel.webp" width="100%" alt="Açık temada sol panel: odalar ve içindekiler, çevrimiçi arkadaşlar, Görkem ile özel sohbet.">
+
+**Masada her şey bir arada.** Sesler panosundan bir sese bas, masadaki herkes duysun. Biri ekranını paylaşınca **İzle**'ye bas, izlerken masayla yazışmaya devam et.
+
+<img src="masa.webp" width="100%" alt="Masada konuşan arkadaşlar, Sesler panosu, Görkem'in yayını ve yanında masa sohbeti.">
+
 ## Windows'a kurulum
 
 1. İnen dosyayı aç.
