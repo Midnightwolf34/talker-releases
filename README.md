@@ -14,11 +14,11 @@
 
 **Odaların ve arkadaşların sol panelde.** Hangi odada kim var, kim çevrimiçi, odaya girmeden görürsün. Bir arkadaşına tıklayınca özel sohbet açılır, istersen oradan sesli de ararsın.
 
-<picture><source media="(max-width: 767px)" srcset="panel-mobil.webp"><img src="panel.webp" width="100%" alt="Açık temada sol panel: odalar ve içindekiler, çevrimiçi arkadaşlar, Görkem ile özel sohbet."></picture>
+<picture><source media="(max-width: 767px)" srcset="panel-mobil.gif"><img src="panel.webp" width="100%" alt="Açık temada sol panel: odalar ve içindekiler, çevrimiçi arkadaşlar, Görkem ile özel sohbet."></picture>
 
 **Masada her şey bir arada.** Sesler panosundan bir sese bas, masadaki herkes duysun. Biri ekranını paylaşınca **İzle**'ye bas, izlerken masayla yazışmaya devam et.
 
-<picture><source media="(max-width: 767px)" srcset="masa-mobil.webp"><img src="masa.webp" width="100%" alt="Masada konuşan arkadaşlar, Sesler panosu, Görkem'in yayını ve yanında masa sohbeti."></picture>
+<picture><source media="(max-width: 767px)" srcset="masa-mobil.gif"><img src="masa.webp" width="100%" alt="Masada konuşan arkadaşlar, Sesler panosu, Görkem'in yayını ve yanında masa sohbeti."></picture>
 
 ## Windows'a kurulum
 
